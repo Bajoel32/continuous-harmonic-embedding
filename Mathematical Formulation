@@ -1,0 +1,9 @@
+Continuous Input x 
+         │
+         ├───> [ × ω_1 ] ───> Sin/Cos ───> [ sin(ω_1 x), cos(ω_1 x) ]
+         ├───> [ × ω_2 ] ───> Sin/Cos ───> [ sin(ω_2 x), cos(ω_2 x) ]
+         │         :
+         └───> [ × ω_K ] ───> Sin/Cos ───> [ sin(ω_K x), cos(ω_K x) ]
+                                                       │
+                                                       ▼
+                                            Harmonic Vector Output
